@@ -1,14 +1,16 @@
 [![CPU × LLM Systems × Micromagnetic Simulation](assets/typing.svg)](https://liaoziqi-gzfls.github.io/)
 
-# Liao Ziqi
+# 👋 Hi, I'm Liao Ziqi
 
 **Computer systems · HPC · AI agents** at Southern University of Science and Technology (SUSTech)
 
 I work on processor timing, GPU solvers and tools that let language models use a desktop. I also make short films with code.
 
-[Portfolio](https://liaoziqi-gzfls.github.io/en/) · [中文主页](https://liaoziqi-gzfls.github.io/) · [Technical blog](https://www.sustlzq.cn/) · [All repositories](https://github.com/LiaoZiqi-GZFLS?tab=repositories)
+[![个人主页](https://img.shields.io/badge/GitHub%20Pages-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-181717?style=for-the-badge&logo=github)](https://liaoziqi-gzfls.github.io/)
+[![English portfolio](https://img.shields.io/badge/Portfolio-EN-1f6feb?style=for-the-badge&logo=githubpages)](https://liaoziqi-gzfls.github.io/en/)
+[![我的博客](https://img.shields.io/badge/Blog-%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2-0e7490?style=for-the-badge&logo=rss&logoColor=white)](https://www.sustlzq.cn/)
 
-## Selected work
+## 🔧 Selected work
 
 **[LA32R · Three-issue out-of-order CPU](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu)** · SpinalHDL / FPGA
 
@@ -26,12 +28,30 @@ I tuned parallelism, compiler settings and I/O for a weather simulation on a 128
 
 Agent-View turns desktop controls into numbered text for a language model, then resolves the chosen ID back to screen coordinates. [How grounding works ↗](https://www.sustlzq.cn/blog/ba-ping-mu-fan-yi-cheng-llm-neng-du-de-wen-ben-agent-view-de-zhuo-mian-gan-zhi-ceng-she-ji/)
 
-## Other projects
+## ✨ Other projects
 
 - [remote-skill](https://github.com/LiaoZiqi-GZFLS/remote-skill) · Persistent SSH workspaces for agents and humans. [Session design ↗](https://www.sustlzq.cn/blog/ba-ssh-bian-cheng-ke-bian-cheng-gong-zuo-qu-rsk-de-keeper-hui-hua-jia-gou/)
 - [残像 / AFTERIMAGE](https://github.com/LiaoZiqi-GZFLS/MikuDisappear) · A 4:55 music film rendered frame by frame with WebGL2 and Canvas2D. [Making of ↗](https://www.sustlzq.cn/blog/mei-you-su-cai-ye-mei-you-jian-ji-yong-webgl2-zhu-zhen-sheng-cheng-yi-zhi-chu-yin-wei-lai-mv/)
 
-## Contributions
+## 🧰 Tech stack
+
+![Python, PyTorch, Go, Rust, C, C++ and Java](https://skillicons.dev/icons?i=python,pytorch,go,rust,c,cpp,java&theme=dark)
+![Scala, TypeScript, Linux, Git, GitHub Actions, Docker and VS Code](https://skillicons.dev/icons?i=scala,typescript,linux,git,githubactions,docker,vscode&theme=dark)
+
+![SpinalHDL](https://img.shields.io/badge/FPGA-SpinalHDL-3b62c4?style=flat-square)
+![Verilog](https://img.shields.io/badge/RTL-Verilog-6d46bd?style=flat-square)
+![CUDA](https://img.shields.io/badge/GPU-CUDA-527d06?style=flat-square&logo=nvidia&logoColor=white)
+![MPI and OpenMP](https://img.shields.io/badge/HPC-MPI%20%2B%20OpenMP-08758b?style=flat-square)
+
+## 📊 GitHub stats
+
+[![GitHub followers](https://img.shields.io/github/followers/LiaoZiqi-GZFLS?style=for-the-badge&label=Followers&color=181717)](https://github.com/LiaoZiqi-GZFLS?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/LiaoZiqi-GZFLS?style=for-the-badge&color=1f6feb)](https://github.com/LiaoZiqi-GZFLS?tab=repositories)
+[![Profile last commit](https://img.shields.io/github/last-commit/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS?style=for-the-badge&label=Profile%20update&color=0e7490)](https://github.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/commits/master/)
+
+[Browse all repositories →](https://github.com/LiaoZiqi-GZFLS?tab=repositories)
+
+## 🐍 Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/output/github-contribution-grid-snake-dark.svg">
