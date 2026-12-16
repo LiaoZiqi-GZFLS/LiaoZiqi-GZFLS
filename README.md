@@ -10,6 +10,10 @@ I work on processor timing, GPU solvers and tools that let language models use a
 [![English portfolio](https://img.shields.io/badge/Portfolio-EN-1f6feb?style=for-the-badge&logo=githubpages)](https://liaoziqi-gzfls.github.io/en/)
 [![我的博客](https://img.shields.io/badge/Blog-%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2-0e7490?style=for-the-badge&logo=rss&logoColor=white)](https://www.sustlzq.cn/)
 
+[![Terminal dashboard with CPU, GPU, WRF and creative coding results](assets/console.svg)](https://liaoziqi-gzfls.github.io/en/lab/)
+
+**[Interactive lab](https://liaoziqi-gzfls.github.io/en/lab/)** · [CPU cycles](https://liaoziqi-gzfls.github.io/en/lab/#cpu) · [Magnetic domains](https://liaoziqi-gzfls.github.io/en/lab/#mumax) · [Benchmarks](https://liaoziqi-gzfls.github.io/en/lab/#wrf) · [Agent vision](https://liaoziqi-gzfls.github.io/en/lab/#agent) · [Creative coding](https://liaoziqi-gzfls.github.io/en/lab/#film)
+
 ## 🔧 Selected work
 
 **[LA32R · Three-issue out-of-order CPU](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu)** · SpinalHDL / FPGA
@@ -32,6 +36,14 @@ Agent-View turns desktop controls into numbered text for a language model, then 
 
 - [remote-skill](https://github.com/LiaoZiqi-GZFLS/remote-skill) · Persistent SSH workspaces for agents and humans. [Session design ↗](https://www.sustlzq.cn/blog/ba-ssh-bian-cheng-ke-bian-cheng-gong-zuo-qu-rsk-de-keeper-hui-hua-jia-gou/)
 - [残像 / AFTERIMAGE](https://github.com/LiaoZiqi-GZFLS/MikuDisappear) · A 4:55 music film rendered frame by frame with WebGL2 and Canvas2D. [Making of ↗](https://www.sustlzq.cn/blog/mei-you-su-cai-ye-mei-you-jian-ji-yong-webgl2-zhu-zhen-sheng-cheng-yi-zhi-chu-yin-wei-lai-mv/)
+
+## 🌍 Open source contributions
+
+- [OpenCV Contrib #4325](https://github.com/opencv/opencv_contrib/pull/4325) · **Open** · Proposed an ArUco pipeline with YuNet region proposals, neural corner refinement and decoding.
+- [AIRI #1812](https://github.com/moeru-ai/airi/pull/1812) · **Merged** · Fixed the Electron client reverting to the system language on restart.
+- [dntb #11](https://github.com/unnameduser5000/dntb/pull/11) · **Merged** · Added pan and zoom to the full-screen map.
+
+[Project timeline](https://liaoziqi-gzfls.github.io/en/#timeline) · Status checked 17 Dec 2026.
 
 ## 🧰 Tech stack
 

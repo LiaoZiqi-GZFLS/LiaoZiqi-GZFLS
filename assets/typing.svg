@@ -1,25 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="46" viewBox="0 0 590 46" role="img" aria-labelledby="title">
-  <title id="title">CPU × LLM Systems × Micromagnetic Simulation</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="596" height="46" viewBox="0 0 596 46" role="img" aria-labelledby="title">
+  <title id="title">CPU × LLM Systems × Micromagnetic Simulation · CPU Architecture × High Performance Computing · GPU Computing × Micromagnetics · AI Agents × Computer Vision · Creative Coding × Computer Graphics · Benchmark first, implement second.</title>
   <style>
-    svg { color: #0969da }
-    text { fill: currentColor; font: 600 20px 'Cascadia Mono',Consolas,monospace }
-    #caret { fill: currentColor }
-    @media (prefers-color-scheme:dark) { svg { color:#58caff } }
+    svg {color:#0969da}
+    text {font:600 20px 'Cascadia Mono',Consolas,monospace;fill:currentColor}
+    .caret {fill:currentColor}
+    .line {visibility:hidden}
+    #row0 {visibility:visible}
+    @media (prefers-color-scheme:dark) {svg {color:#58caff}}
     @media (prefers-reduced-motion:no-preference) {
-      #mask, #cursor { animation: type 8s steps(44,end) infinite }
-      #caret { animation: blink 1s step-end infinite }
+      .line {animation:show 36s linear infinite}
+      .move {animation:type 36s infinite}
+      .caret {animation:blink 1s step-end infinite}
+      #row0, #row0 .move, #mask0 {animation-delay:-36s}
+      #row0 .move, #mask0 {--offset:-528px;animation-timing-function:steps(44,end)}
+      #row1, #row1 .move, #mask1 {animation-delay:-30s}
+      #row1 .move, #mask1 {--offset:-540px;animation-timing-function:steps(45,end)}
+      #row2, #row2 .move, #mask2 {animation-delay:-24s}
+      #row2 .move, #mask2 {--offset:-360px;animation-timing-function:steps(30,end)}
+      #row3, #row3 .move, #mask3 {animation-delay:-18s}
+      #row3 .move, #mask3 {--offset:-324px;animation-timing-function:steps(27,end)}
+      #row4, #row4 .move, #mask4 {animation-delay:-12s}
+      #row4 .move, #mask4 {--offset:-420px;animation-timing-function:steps(35,end)}
+      #row5, #row5 .move, #mask5 {animation-delay:-6s}
+      #row5 .move, #mask5 {--offset:-408px;animation-timing-function:steps(34,end)}
     }
+    @keyframes show {0%,16.65%{visibility:visible}16.66%,100%{visibility:hidden}}
     @keyframes type {
-      0%, 6% { transform: translateX(-528px) }
-      40%, 88% { transform: translateX(0) }
-      100% { transform: translateX(-528px) }
+      0%, 0.35% {transform:translateX(var(--offset))}
+      6.7%, 14.1% {transform:translateX(0)}
+      16.65%, 100% {transform:translateX(var(--offset))}
     }
-    @keyframes blink { 50% { opacity:0 } }
+    @keyframes blink {50%{opacity:0}}
   </style>
   <defs>
-    <clipPath id="line"><rect id="mask" x="30" width="528" height="46"/></clipPath>
+    <clipPath id="clip0"><rect class="move" id="mask0" x="30" width="528" height="46"/></clipPath>
+    <clipPath id="clip1"><rect class="move" id="mask1" x="30" width="540" height="46"/></clipPath>
+    <clipPath id="clip2"><rect class="move" id="mask2" x="30" width="360" height="46"/></clipPath>
+    <clipPath id="clip3"><rect class="move" id="mask3" x="30" width="324" height="46"/></clipPath>
+    <clipPath id="clip4"><rect class="move" id="mask4" x="30" width="420" height="46"/></clipPath>
+    <clipPath id="clip5"><rect class="move" id="mask5" x="30" width="408" height="46"/></clipPath>
   </defs>
   <path d="M4 15l9 8-9 8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="30" y="30" textLength="528" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">CPU × LLM Systems × Micromagnetic Simulation</text>
-  <g id="cursor"><rect id="caret" x="561" y="10" width="3" height="25" rx="1"/></g>
+  <g id="row0" class="line">
+    <text x="30" y="30" textLength="528" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">CPU × LLM Systems × Micromagnetic Simulation</text>
+    <g class="move"><rect class="caret" x="561" y="10" width="3" height="25" rx="1"/></g>
+  </g>
+  <g id="row1" class="line">
+    <text x="30" y="30" textLength="540" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">CPU Architecture × High Performance Computing</text>
+    <g class="move"><rect class="caret" x="573" y="10" width="3" height="25" rx="1"/></g>
+  </g>
+  <g id="row2" class="line">
+    <text x="30" y="30" textLength="360" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">GPU Computing × Micromagnetics</text>
+    <g class="move"><rect class="caret" x="393" y="10" width="3" height="25" rx="1"/></g>
+  </g>
+  <g id="row3" class="line">
+    <text x="30" y="30" textLength="324" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip3)">AI Agents × Computer Vision</text>
+    <g class="move"><rect class="caret" x="357" y="10" width="3" height="25" rx="1"/></g>
+  </g>
+  <g id="row4" class="line">
+    <text x="30" y="30" textLength="420" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip4)">Creative Coding × Computer Graphics</text>
+    <g class="move"><rect class="caret" x="453" y="10" width="3" height="25" rx="1"/></g>
+  </g>
+  <g id="row5" class="line">
+    <text x="30" y="30" textLength="408" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip5)">Benchmark first, implement second.</text>
+    <g class="move"><rect class="caret" x="441" y="10" width="3" height="25" rx="1"/></g>
+  </g>
 </svg>

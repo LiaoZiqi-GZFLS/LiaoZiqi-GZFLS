@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="296" viewBox="0 0 820 296" role="img" aria-labelledby="title">
+  <title id="title">LA32R team clock, H100 stepping throughput, WRF elapsed time and film runtime</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#081327"/><stop offset="1" stop-color="#122446"/></linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="18" height="18"><circle cx="2" cy="2" r="1" fill="#78a4d7" opacity=".14"/></pattern>
+    <linearGradient id="beam"><stop stop-color="#64d5ff" stop-opacity="0"/><stop offset=".5" stop-color="#75f5dc"/><stop offset="1" stop-color="#64d5ff" stop-opacity="0"/></linearGradient>
+    <clipPath id="line"><rect x="24" y="55" width="772" height="3"/></clipPath>
+  </defs>
+  <style>
+    text{font:500 21px 'Cascadia Mono',Consolas,monospace;fill:#c8dbfa}
+    .value{font-size:26px;font-weight:700;fill:white}
+    .name{font-size:20px;font-weight:700;fill:inherit}
+    .spark{fill:none;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}
+    @media(prefers-reduced-motion:no-preference){
+      #ray{animation:scan 6s ease-in-out infinite alternate}
+      @keyframes scan{from{transform:translateX(-70px)}to{transform:translateX(690px)}}
+    }
+  </style>
+  <rect width="820" height="296" rx="18" fill="url(#bg)"/>
+  <rect width="820" height="296" rx="18" fill="url(#grid)"/>
+  <circle cx="32" cy="30" r="5" fill="#ff8286"/><circle cx="50" cy="30" r="5" fill="#ffc874"/><circle cx="68" cy="30" r="5" fill="#65edca"/>
+  <text x="98" y="37">liaoziqi@sustech ~ $ neofetch</text>
+  <text x="790" y="37" text-anchor="end" style="fill:#68e8d0">LAB ↗</text>
+  <path d="M24 56H796" stroke="#2a4866"/>
+  <g clip-path="url(#line)"><rect id="ray" x="30" y="55" width="146" height="2" fill="url(#beam)"/></g>
+  <g transform="translate(0 104)" fill="#76caff">
+    <rect x="30" y="-17" width="5" height="20" rx="2"/>
+    <text class="name" x="51">CPU</text>
+    <text class="value" x="137">105.887 MHz</text>
+    <text x="361">LA32R · team clock</text>
+    <path class="spark" stroke="#76caff" d="M670 0h15v-20h20V0h20v-20h20V0h20v-20h20"/>
+  </g>
+  <g transform="translate(0 155)" fill="#60efda">
+    <rect x="30" y="-17" width="5" height="20" rx="2"/>
+    <text class="name" x="51">GPU</text>
+    <text class="value" x="137">8.8×</text>
+    <text x="361">H100 · Heun stepping</text>
+    <path class="spark" stroke="#60efda" d="M670 -9q10 -27 20 0t20 0t20 0t20 0t20 0t20 0"/>
+  </g>
+  <g transform="translate(0 206)" fill="#c3a2ff">
+    <rect x="30" y="-17" width="5" height="20" rx="2"/>
+    <text class="name" x="51">WRF</text>
+    <text class="value" x="137">443 → 37 s</text>
+    <text x="361">128-core Xeon case</text>
+    <path class="spark" stroke="#c3a2ff" d="M670 -21H698V-8H730V-2H758V2H790"/>
+  </g>
+  <g transform="translate(0 257)" fill="#ffb478">
+    <rect x="30" y="-17" width="5" height="20" rx="2"/>
+    <text class="name" x="51">FILM</text>
+    <text class="value" x="137">04:55</text>
+    <text x="361">18 chapters · 54 shots</text>
+    <path class="spark" stroke="#ffb478" d="M670 -10v0.0 M675 -10v13.5 M680 -10v7.2 M685 -10v-9.6 M690 -10v-12.4 M695 -10v3.0 M700 -10v14.0 M705 -10v4.5 M710 -10v-11.6 M715 -10v-10.7 M720 -10v5.9 M725 -10v13.8 M730 -10v1.5 M735 -10v-13.0 M740 -10v-8.5 M745 -10v8.5 M750 -10v13.0 M755 -10v-1.5 M760 -10v-13.8 M765 -10v-5.9 M770 -10v10.7 M775 -10v11.6 M780 -10v-4.5 M785 -10v-14.0"/>
+  </g>
+</svg>
