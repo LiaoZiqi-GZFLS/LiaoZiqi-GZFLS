@@ -1,49 +1,41 @@
-<!-- 动态标题：打字机动画 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=560&lines=CPU+%C3%97+LLM+Systems+%C3%97+Micromagnetic+Simulation;LA32R+3-issue+Out-of-Order+Superscalar+%F0%9F%9A%80)](https://git.io/typing-svg)
+# Liao Ziqi
 
-# 👋 Hi, I'm LiaoZiqi
+**Computer systems · HPC · AI agents** at Southern University of Science and Technology (SUSTech)
 
-<p align="center">
-  <a href="https://liaoziqi-gzfls.github.io/"><img src="https://img.shields.io/badge/GitHub%20Pages-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-181717?style=for-the-badge&logo=github" alt="个人主页"></a>
-  <a href="https://www.sustlzq.cn"><img src="https://img.shields.io/badge/Blog-%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2-1f6feb?style=for-the-badge&logo=rss" alt="我的博客"></a>
-</p>
+I work on processor timing, GPU solvers and tools that let language models use a desktop. I also make short films with code.
 
-🎓 南方科技大学 · 计算机系统能力竞赛 **龙芯杯** 参赛队员（队：夜神骇客 · T2026143250012561）
-🔬 方向：**CPU 微架构** / **GPU 加速微磁学仿真** / **LLM 驱动的 GUI 智能体**
-🛠️ 方法论：先建模量化，再决策实现 —— benchmark first, implement second.
+[Portfolio](https://liaoziqi-gzfls.github.io/en/) · [中文主页](https://liaoziqi-gzfls.github.io/) · [Technical blog](https://www.sustlzq.cn/) · [All repositories](https://github.com/LiaoZiqi-GZFLS?tab=repositories)
 
-## 🔧 Highlight Projects
+## Selected work
 
-| 项目 | 说明 |
-|---|---|
-| [nscscc2026-loongarch-cpu](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu) | 2026 龙芯杯 LA32R **三发射乱序超标量**处理器核（基于 NOP-Core，SpinalHDL）；自主完成 S3v2 前端时序重构、105 MHz 收敛与等价性验证 |
-| [GPU 微磁学仿真器](https://github.com/LiaoZiqi-GZFLS/Mumax3) | mumax³ fork：Go + CUDA 的 GPU 加速 micromagnetic simulator（物理 × ML 数据引擎方向）|
-| [Primitive-CUA](https://github.com/LiaoZiqi-GZFLS/Primitive-CUA) | LLM 驱动的桌面自动化智能体（CUA），含任务耗时与 token 统计 |
-| [Agent-View](https://github.com/LiaoZiqi-GZFLS/Agent-View) | 屏幕像素 → 文本标记：OCR + 元素检测 + grounding，面向纯文本 LLM 的 Windows 感知层 |
-| [Caelum-Agent](https://github.com/LiaoZiqi-GZFLS/Caelum-Agent) | CUA Agent 框架（fork 演进自 Caelum-Agent-Pro）|
-| [penpot-local](https://github.com/LiaoZiqi-GZFLS/penpot-local) | Penpot Windows 原生便携版打包（内置 Node/JDK/便携 Postgres，MPL-2.0）|
-| [Controller-III](https://github.com/LiaoZiqi-GZFLS/Controller-III) | Rust CLI 工具集 |
-| [CVE-2026-42945](https://github.com/LiaoZiqi-GZFLS/CVE-2026-42945) | Nginx 漏洞研究与复现（Python）|
+**[LA32R · Three-issue out-of-order CPU](https://github.com/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu)** · SpinalHDL / FPGA
 
-## 🧰 Tech Stack
+I retimed the S3v2 front end of our NOP-Core-based design and checked cycle-by-cycle equivalence. Setup slack went from **−0.098 to +0.035 ns**. Our team reached **105.887 MHz** and passed 58/58 functional tests. [Timing analysis ↗](https://www.sustlzq.cn/blog/ba-kai-yuan-luan-xu-he-tui-dao-105-mhz-yi-ci-kua-jie-duan-zu-he-qiao-de-liu-shui-hua-zhong-gou/)
 
-[![skills](https://skillicons.dev/icons?i=python,pytorch,go,rust,c,cpp,java,typescript,verilog,linux,git,githubactions,docker,vscode&theme=dark)](https://skillicons.dev)
+**[mumax3-opt · GPU micromagnetics](https://github.com/LiaoZiqi-GZFLS/mumax3-opt)** · PyTorch / Triton
 
-## 📊 GitHub Stats
+I batched independent thermal trajectories and shared operators across them. On a 96-trajectory H100 benchmark, stepping throughput was **8.8×** the fixed-step mumax³ baseline and **7.4×** the tuned baseline. [Accuracy checks](https://github.com/LiaoZiqi-GZFLS/mumax3-opt/blob/main/docs/verification_report.md) · [Experiment log](https://github.com/LiaoZiqi-GZFLS/mumax3-opt/blob/main/docs/OPTIMIZATION_LOG.md)
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/LiaoZiqi-GZFLS?style=for-the-badge&label=Followers&color=181717" alt="GitHub followers">
-  <img src="https://img.shields.io/github/stars/LiaoZiqi-GZFLS/nscscc2026-loongarch-cpu?style=for-the-badge&label=Stars&color=181717" alt="GitHub stars">
-  <img src="https://img.shields.io/github/last-commit/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS?style=for-the-badge&label=Last%20commit&color=181717" alt="Last commit">
-</p>
+**[WRF HPC Optimizer](https://github.com/LiaoZiqi-GZFLS/wrf-hpc-optimizer)** · MPI / OpenMP
 
-## 🐍 Contribution Snake
+I tuned parallelism, compiler settings and I/O for a weather simulation on a 128-core Xeon cluster. Runtime for the competition case fell from **443 s to 37 s**. [Benchmark breakdown ↗](https://www.sustlzq.cn/blog/cong-443-miao-dao-37-miao-yi-ci-wrf-zai-128-he-ji-qun-shang-de-xing-neng-you-hua/)
+
+**[Agent-View](https://github.com/LiaoZiqi-GZFLS/Agent-View)** · Python / OCR / UI Automation
+
+Agent-View turns desktop controls into numbered text for a language model, then resolves the chosen ID back to screen coordinates. [How grounding works ↗](https://www.sustlzq.cn/blog/ba-ping-mu-fan-yi-cheng-llm-neng-du-de-wen-ben-agent-view-de-zhuo-mian-gan-zhi-ceng-she-ji/)
+
+## Other projects
+
+- [remote-skill](https://github.com/LiaoZiqi-GZFLS/remote-skill) · Persistent SSH workspaces for agents and humans. [Session design ↗](https://www.sustlzq.cn/blog/ba-ssh-bian-cheng-ke-bian-cheng-gong-zuo-qu-rsk-de-keeper-hui-hua-jia-gou/)
+- [残像 / AFTERIMAGE](https://github.com/LiaoZiqi-GZFLS/MikuDisappear) · A 4:55 music film rendered frame by frame with WebGL2 and Canvas2D. [Making of ↗](https://www.sustlzq.cn/blog/mei-you-su-cai-ye-mei-you-jian-ji-yong-webgl2-zhu-zhen-sheng-cheng-yi-zhi-chu-yin-wei-lai-mv/)
+
+<details>
+<summary>Contribution animation</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/output/github-contribution-grid-snake.svg">
+  <img alt="Snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/LiaoZiqi-GZFLS/LiaoZiqi-GZFLS/output/github-contribution-grid-snake.svg">
 </picture>
 
----
-<sub>📈 Stats refresh daily via GitHub Actions · Snake animation generated by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
+Generated by [Platane/snk](https://github.com/Platane/snk).
+</details>
