@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="46" viewBox="0 0 590 46" role="img" aria-labelledby="title">
+  <title id="title">CPU × LLM Systems × Micromagnetic Simulation</title>
+  <style>
+    svg { color: #0969da }
+    text { fill: currentColor; font: 600 20px 'Cascadia Mono',Consolas,monospace }
+    #caret { fill: currentColor }
+    @media (prefers-color-scheme:dark) { svg { color:#58caff } }
+    @media (prefers-reduced-motion:no-preference) {
+      #mask, #cursor { animation: type 8s steps(44,end) infinite }
+      #caret { animation: blink 1s step-end infinite }
+    }
+    @keyframes type {
+      0%, 6% { transform: translateX(-528px) }
+      40%, 88% { transform: translateX(0) }
+      100% { transform: translateX(-528px) }
+    }
+    @keyframes blink { 50% { opacity:0 } }
+  </style>
+  <defs>
+    <clipPath id="line"><rect id="mask" x="30" width="528" height="46"/></clipPath>
+  </defs>
+  <path d="M4 15l9 8-9 8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="30" y="30" textLength="528" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">CPU × LLM Systems × Micromagnetic Simulation</text>
+  <g id="cursor"><rect id="caret" x="561" y="10" width="3" height="25" rx="1"/></g>
+</svg>
